@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table</title>
+</head>
+<body>
+    <center>
+        <a href="index.html">Ass 1</a>
+        <a href="Ass2.html"> Ass 2</a>
+        <a href="Ass3.html"> Ass 3</a>
+        <a href="Ass4.html"> Ass 4</a>
+        <a href="Ass5.html"> Ass 5</a>
+     </center> <hr>   
+
+    <h1>Loop</h1>
+    <input placeholder="Table Number" id="table_number" />
+    <input placeholder="No of times" id="number_of_times" /> <br> <br>
+    <button id="table-button">Show Table</button>
+    <div id="table"></div>
+</body>
+<script>
+
+let tableNumber = document.getElementById("table_number");
+let numberOfTimes = document.getElementById("number_of_times");
+let tableBtn = document.getElementById("table-button");
+let divTable = document.getElementById("table");
+
+let renderTable = () => {
+    let tableNumberValue = tableNumber.value
+    let numberOfTimesValue = numberOfTimes.value
+    divTable.innerHTML = ""
+
+    for (let x = 1; x <= numberOfTimesValue; x++) {
+        let para = "<p>" + tableNumberValue + " x " + x + " = " + (tableNumberValue * x) + "</p>"
+        divTable.innerHTML += para
+    }
+}
+tableBtn.addEventListener("click", renderTable);
+</script>
+</html

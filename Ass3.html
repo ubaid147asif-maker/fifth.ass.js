@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown</title>
+</head>
+<body>
+     <center>
+        <a href="index.html">Ass 1</a>
+        <a href="Ass2.html"> Ass 2</a>
+        <a href="Ass3.html"> Ass 3</a>
+        <a href="Ass4.html"> Ass 4</a>
+        <a href="Ass5.html"> Ass 5</a>
+     </center> <hr>   
+
+    <h1> loop</h1>
+    <input placeholder="Enter number" id="enter_number" /> <br> <br>
+    <button id="Start_Countdown">Start Countdown</button>
+    <div id="Result"></div>
+</body>
+<script>
+    let EnterNumber = document.getElementById("enter_number");
+    let StartCountdownBtn = document.getElementById("Start_Countdown");
+    let divResult = document.getElementById("Result")
+
+    let Countdown = () => {
+        let enterNumberValue = EnterNumber.value
+        divResult.innerHTML = ""
+        for (let x = enterNumberValue; x >= 1; x--) {
+            divResult.innerHTML += x + "<Br>"
+        }
+    }
+    StartCountdownBtn.addEventListener("click", Countdown)
+</script>
+</html>

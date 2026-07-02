@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattern</title>
+</head>
+<body>
+    <center>
+        <a href="index.html">Ass 1</a>
+        <a href="Ass2.html"> Ass 2</a>
+        <a href="Ass3.html"> Ass 3</a>
+        <a href="Ass4.html"> Ass 4</a>
+        <a href="Ass5.html"> Ass 5</a>
+     </center> <hr>   
+
+    <h1> loop</h1>
+    <input type="number" placeholder="Enter Number" id="enter_number"> <br> <br>
+    <button id="Show_Pattern">Show Pattern </button>
+    <div id="Result"></div>
+</body>
+<script>
+
+let EnterNumber = document.getElementById("enter_number");
+let ShowPatternBtn =document.getElementById("Show_Pattern");
+let divResult =document.getElementById("Result");
+
+let ShowPattern = () => {
+    let enterNumberValue = EnterNumber.value;
+    divResult.innerHTML = "";
+    for (let x = 1; x <= enterNumberValue; x++) {
+        for (let y = 1; y <= x; y++) {
+            divResult.innerHTML += y;
+        }
+        divResult.innerHTML += "<br>";
+    }
+}
+ShowPatternBtn.addEventListener("click",ShowPattern)
+</script>
+</html>

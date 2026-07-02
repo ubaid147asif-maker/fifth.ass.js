@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show even numbers</title>
+</head>
+<body>
+    <center>
+        <a href="index.html">Ass 1</a>
+        <a href="Ass2.html"> Ass 2</a>
+        <a href="Ass3.html"> Ass 3</a>
+        <a href="Ass4.html"> Ass 4</a>
+        <a href="Ass5.html"> Ass 5</a>
+     </center> <hr>   
+
+    <h1> loop</h1>
+    <input placeholder="Enter number" id="enter_number" /> <br> <br>
+    <button id="Number">Show Even Numbers</button>
+    <div id="Result"></div>
+</body>
+<script>
+    let enterNumber = document.getElementById("enter_number");
+    let NumberBtn = document.getElementById("Number");
+    let divResult = document.getElementById("Result");
+
+   let evenNumbers = () => {
+        let enterNumbervalue = enterNumber.value 
+        divResult.innerHTML = ""
+        for (x = 1; x <= enterNumbervalue; x++) {
+            if (x % 2 ==0) {
+                let para = "<p>" + x + "<p>"
+                    divResult.innerHTML += para
+            }
+        }
+    }
+NumberBtn.addEventListener("click", evenNumbers)
+</script>
+</html>
